@@ -1,0 +1,171 @@
+{
+ "metas": [
+  {
+   "id": "tt37593192",
+   "type": "movie",
+   "name": "Bad Day",
+   "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt37593192/img",
+   "poster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/a/movie-01-tt37593192-20261212.jpg",
+   "posterShape": "poster",
+   "landscapePoster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/w/movie-01-tt37593192-20261212.jpg"
+  },
+  {
+   "id": "tt21357150",
+   "type": "movie",
+   "name": "Avengers: Doomsday",
+   "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt21357150/img",
+   "poster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/a/movie-02-tt21357150-20261212.jpg",
+   "posterShape": "poster",
+   "landscapePoster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/w/movie-02-tt21357150-20261212.jpg"
+  },
+  {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "Proxies",
+   "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Mystery",
+    "Thriller",
+    "Drama"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt38973703/img",
+   "poster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/a/movie-03-tt38973703-20261212.jpg",
+   "posterShape": "poster",
+   "landscapePoster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/w/movie-03-tt38973703-20261212.jpg"
+  },
+  {
+   "id": "tt31378509",
+   "type": "movie",
+   "name": "Dune: Part Three",
+   "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Science Fiction",
+    "Adventure"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt31378509/img",
+   "poster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/a/movie-04-tt31378509-20261212.jpg",
+   "posterShape": "poster",
+   "landscapePoster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/w/movie-04-tt31378509-20261212.jpg"
+  },
+  {
+   "id": "tt39396318",
+   "type": "movie",
+   "name": "Permafrost",
+   "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt39396318/img",
+   "poster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/a/movie-05-tt39396318-20261212.jpg",
+   "posterShape": "poster",
+   "landscapePoster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/w/movie-05-tt39396318-20261212.jpg"
+  },
+  {
+   "id": "tt2056785",
+   "type": "movie",
+   "name": "Wildwood",
+   "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Fantasy"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
+   "poster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/a/movie-06-tt2056785-20261212.jpg",
+   "posterShape": "poster",
+   "landscapePoster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/w/movie-06-tt2056785-20261212.jpg"
+  },
+  {
+   "id": "tt34890576",
+   "type": "movie",
+   "name": "Clayface",
+   "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self\u2026 but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Horror",
+    "Thriller",
+    "Science Fiction"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt34890576/img",
+   "poster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/a/movie-07-tt34890576-20261212.jpg",
+   "posterShape": "poster",
+   "landscapePoster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/w/movie-07-tt34890576-20261212.jpg"
+  },
+  {
+   "id": "tt35866986",
+   "type": "movie",
+   "name": "How to Rob a Bank",
+   "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt35866986/img",
+   "poster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/a/movie-08-tt35866986-20261212.jpg",
+   "posterShape": "poster",
+   "landscapePoster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/w/movie-08-tt35866986-20261212.jpg"
+  },
+  {
+   "id": "tt22084616",
+   "type": "movie",
+   "name": "Spider-Man: Brand New Day",
+   "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+   "releaseInfo": "2026",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt22084616/img",
+   "poster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/a/movie-09-tt22084616-20261212.jpg",
+   "posterShape": "poster",
+   "landscapePoster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/w/movie-09-tt22084616-20261212.jpg"
+  },
+  {
+   "id": "tt38807532",
+   "type": "movie",
+   "name": "Batman: Knightfall Part 2: Knightquest",
+   "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "background": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+   "logo": "https://images.metahub.space/logo/medium/tt38807532/img",
+   "poster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/a/movie-10-tt38807532-20261212.jpg",
+   "posterShape": "poster",
+   "landscapePoster": "https://raw.githubusercontent.com/kazzzzzzzzzzuya/simple-proxy/top10-addon/img/w/movie-10-tt38807532-20261212.jpg"
+  }
+ ],
+ "cacheMaxAge": 3600
+}
